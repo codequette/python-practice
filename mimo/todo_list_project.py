@@ -28,4 +28,3 @@ while True:
       todo_list.pop()
   elif choice == "3":
     print("♡ to-do list ♡ is closed!")
-    break
