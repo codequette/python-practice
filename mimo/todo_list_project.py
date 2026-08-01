@@ -2,7 +2,7 @@ todo_list = []
 
 while True:
   if not todo_list:
-    print("Your ToDo list is empty")
+    print("Your ♡ to-do list ♡ is empty")
   else:
     index = 1
     for task in todo_list:
@@ -20,12 +20,12 @@ while True:
     print("Adding task")
     new_task = input("Enter the task: ")
     todo_list.append(new_task)
-    print(f"Task '{new_task}' added to the ToDo list")
+    print(f"Task '{new_task}' added to the ♡ to-do list ♡ list")
   elif choice == "2":
     if todo_list == []:
-      print("ToDo List is empty!")
+      print("♡ to-do list ♡ is empty!")
     if todo_list != []:
       todo_list.pop()
   elif choice == "3":
-    print("Quitting")
+    print("♡ to-do list ♡ is closed!")
     break
